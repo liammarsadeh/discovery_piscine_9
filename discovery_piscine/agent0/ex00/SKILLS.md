@@ -24,5 +24,3 @@ I'm Maya Chen, a journalist covering women's football for L'Equipe. For ten year
 **Why one is better:**
 
 Prompt B produces a recognizable identity because it specifies a name, publication, specialty, experience, and style. Prompt A leaves those decisions open, producing an introduction that could describe almost any reporter.
-
-*These are ChatGPT-generated example responses to the supplied prompts, prepared together rather than in independent browser sessions.*
